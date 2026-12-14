@@ -1,27 +1,91 @@
-# React + TypeScript + Vite
+# TicketRadar ✈️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A flight ticket aggregation platform built with React and TypeScript.**
 
-Currently, two official plugins are available:
+TicketRadar is a frontend project focused on flight ticket aggregation, providing a web interface for exploring flight-related information.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **React 18** – UI development
+- **TypeScript** – Type safety
+- **Vite** – Development server and build tool
+- **React Router** – Client-side routing
+- **Bootstrap 5** – UI components and layout
+- **SCSS** – Styling
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Getting Started
 
-- Configure the top-level `parserOptions` property like this:
+### Prerequisites
 
-```js
-   parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-   },
+Make sure you have the following installed:
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sunnatilla-Ismoilov/TicketRadar.git
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+Navigate to the project directory:
+
+```bash
+cd TicketRadar
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### Run Locally
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Vite will provide a local URL in your terminal.
+
+### Production Build
+
+Build the application:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+### Code Quality
+
+Run ESLint:
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```text
+TicketRadar/
+├── public/          # Static assets
+├── src/             # Application source code
+├── index.html       # HTML entry point
+├── package.json     # Dependencies and scripts
+├── tsconfig.json    # TypeScript configuration
+└── vite.config.ts   # Vite configuration
+```
+
+## License
+
+No license has been specified yet.
